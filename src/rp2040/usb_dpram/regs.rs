@@ -131,6 +131,7 @@ impl Default for EpBufferControl {
         EpBufferControl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for EpBufferControl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("EpBufferControl")
@@ -261,6 +262,7 @@ impl Default for EpControl {
         EpControl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for EpControl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("EpControl")
@@ -316,6 +318,7 @@ impl Default for SetupPacketHigh {
         SetupPacketHigh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SetupPacketHigh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SetupPacketHigh")
@@ -377,6 +380,7 @@ impl Default for SetupPacketLow {
         SetupPacketLow(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SetupPacketLow {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SetupPacketLow")

@@ -21,6 +21,7 @@ impl Default for AlarmTime15to0 {
         AlarmTime15to0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AlarmTime15to0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AlarmTime15to0")
@@ -61,6 +62,7 @@ impl Default for AlarmTime31to16 {
         AlarmTime31to16(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AlarmTime31to16 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AlarmTime31to16")
@@ -101,6 +103,7 @@ impl Default for AlarmTime47to32 {
         AlarmTime47to32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AlarmTime47to32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AlarmTime47to32")
@@ -141,6 +144,7 @@ impl Default for AlarmTime63to48 {
         AlarmTime63to48(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AlarmTime63to48 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AlarmTime63to48")
@@ -180,6 +184,7 @@ impl Default for Badpasswd {
         Badpasswd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Badpasswd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Badpasswd")
@@ -229,6 +234,7 @@ impl Default for Bod {
         Bod(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Bod {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Bod")
@@ -272,6 +278,7 @@ impl Default for BodCtrl {
         BodCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BodCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BodCtrl")
@@ -321,6 +328,7 @@ impl Default for BodLpEntry {
         BodLpEntry(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BodLpEntry {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BodLpEntry")
@@ -376,6 +384,7 @@ impl Default for BodLpExit {
         BodLpExit(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BodLpExit {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BodLpExit")
@@ -431,6 +440,7 @@ impl Default for Bootdis {
         Bootdis(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Bootdis {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Bootdis")
@@ -630,6 +640,7 @@ impl Default for ChipReset {
         ChipReset(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChipReset {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChipReset")
@@ -687,6 +698,7 @@ impl Default for CurrentPwrupReq {
         CurrentPwrupReq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for CurrentPwrupReq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("CurrentPwrupReq")
@@ -727,6 +739,7 @@ impl Default for DbgPwrcfg {
         DbgPwrcfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DbgPwrcfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DbgPwrcfg")
@@ -763,6 +776,7 @@ impl Default for Dbgconfig {
         Dbgconfig(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dbgconfig {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dbgconfig")
@@ -844,6 +858,7 @@ impl Default for ExtCtrl {
         ExtCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ExtCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ExtCtrl")
@@ -897,6 +912,7 @@ impl Default for ExtTimeRef {
         ExtTimeRef(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ExtTimeRef {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ExtTimeRef")
@@ -972,6 +988,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")
@@ -1010,6 +1027,7 @@ impl Default for LastSwcorePwrup {
         LastSwcorePwrup(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for LastSwcorePwrup {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("LastSwcorePwrup")
@@ -1063,6 +1081,7 @@ impl Default for Lposc {
         Lposc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lposc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lposc")
@@ -1106,6 +1125,7 @@ impl Default for LposcFreqKhzFrac {
         LposcFreqKhzFrac(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for LposcFreqKhzFrac {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("LposcFreqKhzFrac")
@@ -1147,6 +1167,7 @@ impl Default for LposcFreqKhzInt {
         LposcFreqKhzInt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for LposcFreqKhzInt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("LposcFreqKhzInt")
@@ -1212,6 +1233,7 @@ impl Default for PowDelay {
         PowDelay(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PowDelay {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PowDelay")
@@ -1256,6 +1278,7 @@ impl Default for PowFastdiv {
         PowFastdiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PowFastdiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PowFastdiv")
@@ -1353,6 +1376,7 @@ impl Default for Pwrup {
         Pwrup(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pwrup {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pwrup")
@@ -1515,6 +1539,7 @@ impl Default for SeqCfg {
         SeqCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SeqCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SeqCfg")
@@ -1561,6 +1586,7 @@ impl Default for SetTime15to0 {
         SetTime15to0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SetTime15to0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SetTime15to0")
@@ -1601,6 +1627,7 @@ impl Default for SetTime31to16 {
         SetTime31to16(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SetTime31to16 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SetTime31to16")
@@ -1641,6 +1668,7 @@ impl Default for SetTime47to32 {
         SetTime47to32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SetTime47to32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SetTime47to32")
@@ -1681,6 +1709,7 @@ impl Default for SetTime63to48 {
         SetTime63to48(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SetTime63to48 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SetTime63to48")
@@ -1796,6 +1825,7 @@ impl Default for State {
         State(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for State {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("State")
@@ -1995,6 +2025,7 @@ impl Default for Timer {
         Timer(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer")
@@ -2069,6 +2100,7 @@ impl Default for Vreg {
         Vreg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Vreg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Vreg")
@@ -2162,6 +2194,7 @@ impl Default for VregCtrl {
         VregCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for VregCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("VregCtrl")
@@ -2227,6 +2260,7 @@ impl Default for VregLpEntry {
         VregLpEntry(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for VregLpEntry {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("VregLpEntry")
@@ -2296,6 +2330,7 @@ impl Default for VregLpExit {
         VregLpExit(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for VregLpExit {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("VregLpExit")
@@ -2353,6 +2388,7 @@ impl Default for VregSts {
         VregSts(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for VregSts {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("VregSts")
@@ -2432,6 +2468,7 @@ impl Default for Wdsel {
         Wdsel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Wdsel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Wdsel")
@@ -2472,6 +2509,7 @@ impl Default for XoscFreqKhzFrac {
         XoscFreqKhzFrac(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for XoscFreqKhzFrac {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("XoscFreqKhzFrac")
@@ -2513,6 +2551,7 @@ impl Default for XoscFreqKhzInt {
         XoscFreqKhzInt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for XoscFreqKhzInt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("XoscFreqKhzInt")

@@ -34,6 +34,7 @@ impl Default for BootselLedCfg {
         BootselLedCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootselLedCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootselLedCfg")
@@ -113,6 +114,7 @@ impl Default for BootselPllCfg {
         BootselPllCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootselPllCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootselPllCfg")
@@ -165,6 +167,7 @@ impl Default for BootselXoscCfg {
         BootselXoscCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootselXoscCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootselXoscCfg")
@@ -244,6 +247,7 @@ impl Default for FlashDevinfo {
         FlashDevinfo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FlashDevinfo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FlashDevinfo")
@@ -282,6 +286,7 @@ impl Default for NumGpios {
         NumGpios(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for NumGpios {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("NumGpios")
@@ -317,6 +322,7 @@ impl Default for UsbWhiteLabelAddr {
         UsbWhiteLabelAddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbWhiteLabelAddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbWhiteLabelAddr")

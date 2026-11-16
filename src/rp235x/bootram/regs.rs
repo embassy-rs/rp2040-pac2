@@ -20,6 +20,7 @@ impl Default for BootlockStat {
         BootlockStat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootlockStat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootlockStat")

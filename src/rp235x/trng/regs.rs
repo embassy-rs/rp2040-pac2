@@ -46,6 +46,7 @@ impl Default for AutocorrStatistic {
         AutocorrStatistic(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AutocorrStatistic {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AutocorrStatistic")
@@ -97,6 +98,7 @@ impl Default for RndSourceEnable {
         RndSourceEnable(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RndSourceEnable {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RndSourceEnable")
@@ -152,6 +154,7 @@ impl Default for RngBistCntr0 {
         RngBistCntr0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngBistCntr0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngBistCntr0")
@@ -207,6 +210,7 @@ impl Default for RngBistCntr1 {
         RngBistCntr1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngBistCntr1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngBistCntr1")
@@ -262,6 +266,7 @@ impl Default for RngBistCntr2 {
         RngBistCntr2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngBistCntr2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngBistCntr2")
@@ -317,6 +322,7 @@ impl Default for RngDebugEnInput {
         RngDebugEnInput(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngDebugEnInput {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngDebugEnInput")
@@ -408,6 +414,7 @@ impl Default for RngIcr {
         RngIcr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngIcr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngIcr")
@@ -497,6 +504,7 @@ impl Default for RngImr {
         RngImr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngImr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngImr")
@@ -586,6 +594,7 @@ impl Default for RngIsr {
         RngIsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngIsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngIsr")
@@ -723,6 +732,7 @@ impl Default for RngVersion {
         RngVersion(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RngVersion {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RngVersion")
@@ -780,6 +790,7 @@ impl Default for RstBitsCounter {
         RstBitsCounter(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RstBitsCounter {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RstBitsCounter")
@@ -835,6 +846,7 @@ impl Default for TrngBusy {
         TrngBusy(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrngBusy {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrngBusy")
@@ -890,6 +902,7 @@ impl Default for TrngConfig {
         TrngConfig(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrngConfig {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrngConfig")
@@ -969,6 +982,7 @@ impl Default for TrngDebugControl {
         TrngDebugControl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrngDebugControl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrngDebugControl")
@@ -1021,6 +1035,7 @@ impl Default for TrngSwReset {
         TrngSwReset(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrngSwReset {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrngSwReset")
@@ -1076,6 +1091,7 @@ impl Default for TrngValid {
         TrngValid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrngValid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrngValid")

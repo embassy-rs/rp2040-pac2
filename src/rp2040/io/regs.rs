@@ -62,6 +62,7 @@ impl Default for GpioCtrl {
         GpioCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for GpioCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("GpioCtrl")
@@ -187,6 +188,7 @@ impl Default for GpioStatus {
         GpioStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for GpioStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("GpioStatus")
@@ -275,6 +277,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")

@@ -34,6 +34,7 @@ impl Default for Bod {
         Bod(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Bod {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Bod")
@@ -113,6 +114,7 @@ impl Default for ChipReset {
         ChipReset(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChipReset {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChipReset")
@@ -189,6 +191,7 @@ impl Default for Vreg {
         Vreg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Vreg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Vreg")

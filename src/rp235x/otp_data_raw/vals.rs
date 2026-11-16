@@ -1,5 +1,6 @@
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Cs0Size {
     None = 0x0,
@@ -67,6 +68,7 @@ impl Cs1Size {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cs1Size {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -121,7 +123,8 @@ impl From<Cs1Size> for u16 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum PageLock {
     #[doc = "Bootloader permits user reads and writes to this page."]
@@ -156,7 +159,8 @@ impl From<PageLock> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum PageLockNoKeyState {
     ReadOnly = 0x0,
@@ -201,6 +205,7 @@ impl Range {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Range {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -265,6 +270,7 @@ impl UsbWhiteLabelAddr {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbWhiteLabelAddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

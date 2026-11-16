@@ -34,6 +34,7 @@ impl Default for ChTransCount {
         ChTransCount(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChTransCount {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChTransCount")
@@ -77,6 +78,7 @@ impl Default for ChanAbort {
         ChanAbort(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChanAbort {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChanAbort")
@@ -318,6 +320,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -370,6 +373,7 @@ impl Default for DbgCtdreq {
         DbgCtdreq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DbgCtdreq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DbgCtdreq")
@@ -431,6 +435,7 @@ impl Default for FifoLevels {
         FifoLevels(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FifoLevels {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FifoLevels")
@@ -500,6 +505,7 @@ impl Default for MpuCtrl {
         MpuCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for MpuCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("MpuCtrl")
@@ -545,6 +551,7 @@ impl Default for MultiChanTrigger {
         MultiChanTrigger(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for MultiChanTrigger {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("MultiChanTrigger")
@@ -584,6 +591,7 @@ impl Default for NChannels {
         NChannels(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for NChannels {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("NChannels")
@@ -645,6 +653,7 @@ impl Default for SeccfgCh {
         SeccfgCh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SeccfgCh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SeccfgCh")
@@ -702,6 +711,7 @@ impl Default for SeccfgIrq {
         SeccfgIrq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SeccfgIrq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SeccfgIrq")
@@ -789,6 +799,7 @@ impl Default for SeccfgMisc {
         SeccfgMisc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SeccfgMisc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SeccfgMisc")
@@ -893,6 +904,7 @@ impl Default for SniffCtrl {
         SniffCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SniffCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SniffCtrl")
@@ -947,6 +959,7 @@ impl Default for Timer {
         Timer(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer")

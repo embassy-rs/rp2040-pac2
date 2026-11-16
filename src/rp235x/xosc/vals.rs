@@ -15,6 +15,7 @@ impl CtrlFreqRange {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for CtrlFreqRange {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -65,6 +66,7 @@ impl Dormant {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dormant {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -111,6 +113,7 @@ impl Enable {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Enable {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -143,7 +146,8 @@ impl From<Enable> for u16 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum StatusFreqRange {
     _115mhz = 0x0,

@@ -82,6 +82,7 @@ impl Default for ClkAdcCtrl {
         ClkAdcCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkAdcCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkAdcCtrl")
@@ -123,6 +124,7 @@ impl Default for ClkAdcDiv {
         ClkAdcDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkAdcDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkAdcDiv")
@@ -160,6 +162,7 @@ impl Default for ClkAdcSelected {
         ClkAdcSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkAdcSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkAdcSelected")
@@ -273,6 +276,7 @@ impl Default for ClkGpoutCtrl {
         ClkGpoutCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkGpoutCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkGpoutCtrl")
@@ -327,6 +331,7 @@ impl Default for ClkGpoutDiv {
         ClkGpoutDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkGpoutDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkGpoutDiv")
@@ -370,6 +375,7 @@ impl Default for ClkGpoutSelected {
         ClkGpoutSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkGpoutSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkGpoutSelected")
@@ -471,6 +477,7 @@ impl Default for ClkHstxCtrl {
         ClkHstxCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkHstxCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkHstxCtrl")
@@ -512,6 +519,7 @@ impl Default for ClkHstxDiv {
         ClkHstxDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkHstxDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkHstxDiv")
@@ -549,6 +557,7 @@ impl Default for ClkHstxSelected {
         ClkHstxSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkHstxSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkHstxSelected")
@@ -626,6 +635,7 @@ impl Default for ClkPeriCtrl {
         ClkPeriCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkPeriCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkPeriCtrl")
@@ -665,6 +675,7 @@ impl Default for ClkPeriDiv {
         ClkPeriDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkPeriDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkPeriDiv")
@@ -702,6 +713,7 @@ impl Default for ClkPeriSelected {
         ClkPeriSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkPeriSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkPeriSelected")
@@ -755,6 +767,7 @@ impl Default for ClkRefCtrl {
         ClkRefCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkRefCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkRefCtrl")
@@ -797,6 +810,7 @@ impl Default for ClkRefDiv {
         ClkRefDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkRefDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkRefDiv")
@@ -834,6 +848,7 @@ impl Default for ClkRefSelected {
         ClkRefSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkRefSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkRefSelected")
@@ -887,6 +902,7 @@ impl Default for ClkSysCtrl {
         ClkSysCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkSysCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkSysCtrl")
@@ -941,6 +957,7 @@ impl Default for ClkSysDiv {
         ClkSysDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkSysDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkSysDiv")
@@ -1019,6 +1036,7 @@ impl Default for ClkSysResusCtrl {
         ClkSysResusCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkSysResusCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkSysResusCtrl")
@@ -1058,6 +1076,7 @@ impl Default for ClkSysResusStatus {
         ClkSysResusStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkSysResusStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkSysResusStatus")
@@ -1099,6 +1118,7 @@ impl Default for ClkSysSelected {
         ClkSysSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkSysSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkSysSelected")
@@ -1200,6 +1220,7 @@ impl Default for ClkUsbCtrl {
         ClkUsbCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkUsbCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkUsbCtrl")
@@ -1241,6 +1262,7 @@ impl Default for ClkUsbDiv {
         ClkUsbDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkUsbDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkUsbDiv")
@@ -1278,6 +1300,7 @@ impl Default for ClkUsbSelected {
         ClkUsbSelected(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkUsbSelected {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkUsbSelected")
@@ -1316,6 +1339,7 @@ impl Default for DftclkLposcCtrl {
         DftclkLposcCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DftclkLposcCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DftclkLposcCtrl")
@@ -1350,6 +1374,7 @@ impl Default for DftclkRoscCtrl {
         DftclkRoscCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DftclkRoscCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DftclkRoscCtrl")
@@ -1384,6 +1409,7 @@ impl Default for DftclkXoscCtrl {
         DftclkXoscCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DftclkXoscCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DftclkXoscCtrl")
@@ -1729,6 +1755,7 @@ impl Default for Enabled0 {
         Enabled0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Enabled0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Enabled0")
@@ -2095,6 +2122,7 @@ impl Default for Enabled1 {
         Enabled1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Enabled1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Enabled1")
@@ -2160,6 +2188,7 @@ impl Default for Fc0Delay {
         Fc0Delay(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0Delay {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0Delay")
@@ -2195,6 +2224,7 @@ impl Default for Fc0Interval {
         Fc0Interval(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0Interval {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0Interval")
@@ -2234,6 +2264,7 @@ impl Default for Fc0MaxKhz {
         Fc0MaxKhz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0MaxKhz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0MaxKhz")
@@ -2273,6 +2304,7 @@ impl Default for Fc0MinKhz {
         Fc0MinKhz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0MinKhz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0MinKhz")
@@ -2312,6 +2344,7 @@ impl Default for Fc0RefKhz {
         Fc0RefKhz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0RefKhz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0RefKhz")
@@ -2361,6 +2394,7 @@ impl Default for Fc0Result {
         Fc0Result(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0Result {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0Result")
@@ -2402,6 +2436,7 @@ impl Default for Fc0Src {
         Fc0Src(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0Src {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0Src")
@@ -2523,6 +2558,7 @@ impl Default for Fc0Status {
         Fc0Status(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fc0Status {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fc0Status")
@@ -2565,6 +2601,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")
@@ -2914,6 +2951,7 @@ impl Default for SleepEn0 {
         SleepEn0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SleepEn0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SleepEn0")
@@ -3280,6 +3318,7 @@ impl Default for SleepEn1 {
         SleepEn1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SleepEn1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SleepEn1")
@@ -3655,6 +3694,7 @@ impl Default for WakeEn0 {
         WakeEn0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for WakeEn0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("WakeEn0")
@@ -4021,6 +4061,7 @@ impl Default for WakeEn1 {
         WakeEn1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for WakeEn1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("WakeEn1")

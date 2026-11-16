@@ -34,6 +34,7 @@ impl Default for DivCsr {
         DivCsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DivCsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DivCsr")
@@ -113,6 +114,7 @@ impl Default for FifoSt {
         FifoSt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FifoSt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FifoSt")
@@ -158,6 +160,7 @@ impl Default for Interp0Accum0Add {
         Interp0Accum0Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0Accum0Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0Accum0Add")
@@ -197,6 +200,7 @@ impl Default for Interp0Accum1Add {
         Interp0Accum1Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0Accum1Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0Accum1Add")
@@ -370,6 +374,7 @@ impl Default for Interp0CtrlLane0 {
         Interp0CtrlLane0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0CtrlLane0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0CtrlLane0")
@@ -502,6 +507,7 @@ impl Default for Interp0CtrlLane1 {
         Interp0CtrlLane1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0CtrlLane1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0CtrlLane1")
@@ -544,6 +550,7 @@ impl Default for Interp1Accum0Add {
         Interp1Accum0Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1Accum0Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1Accum0Add")
@@ -583,6 +590,7 @@ impl Default for Interp1Accum1Add {
         Interp1Accum1Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1Accum1Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1Accum1Add")
@@ -756,6 +764,7 @@ impl Default for Interp1CtrlLane0 {
         Interp1CtrlLane0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1CtrlLane0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1CtrlLane0")
@@ -888,6 +897,7 @@ impl Default for Interp1CtrlLane1 {
         Interp1CtrlLane1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1CtrlLane1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1CtrlLane1")

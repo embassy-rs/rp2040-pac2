@@ -58,6 +58,7 @@ impl Default for BusPriority {
         BusPriority(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BusPriority {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BusPriority")
@@ -98,6 +99,7 @@ impl Default for BusPriorityAck {
         BusPriorityAck(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BusPriorityAck {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BusPriorityAck")
@@ -139,6 +141,7 @@ impl Default for Perfctr {
         Perfctr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Perfctr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Perfctr")
@@ -176,6 +179,7 @@ impl Default for Perfsel {
         Perfsel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Perfsel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Perfsel")

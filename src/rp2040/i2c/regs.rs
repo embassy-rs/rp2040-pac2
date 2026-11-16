@@ -22,6 +22,7 @@ impl Default for IcAckGeneralCall {
         IcAckGeneralCall(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcAckGeneralCall {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcAckGeneralCall")
@@ -63,6 +64,7 @@ impl Default for IcClrActivity {
         IcClrActivity(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrActivity {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrActivity")
@@ -104,6 +106,7 @@ impl Default for IcClrGenCall {
         IcClrGenCall(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrGenCall {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrGenCall")
@@ -145,6 +148,7 @@ impl Default for IcClrIntr {
         IcClrIntr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrIntr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrIntr")
@@ -182,6 +186,7 @@ impl Default for IcClrRdReq {
         IcClrRdReq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrRdReq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrRdReq")
@@ -223,6 +228,7 @@ impl Default for IcClrRestartDet {
         IcClrRestartDet(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrRestartDet {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrRestartDet")
@@ -264,6 +270,7 @@ impl Default for IcClrRxDone {
         IcClrRxDone(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrRxDone {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrRxDone")
@@ -305,6 +312,7 @@ impl Default for IcClrRxOver {
         IcClrRxOver(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrRxOver {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrRxOver")
@@ -346,6 +354,7 @@ impl Default for IcClrRxUnder {
         IcClrRxUnder(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrRxUnder {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrRxUnder")
@@ -387,6 +396,7 @@ impl Default for IcClrStartDet {
         IcClrStartDet(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrStartDet {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrStartDet")
@@ -428,6 +438,7 @@ impl Default for IcClrStopDet {
         IcClrStopDet(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrStopDet {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrStopDet")
@@ -469,6 +480,7 @@ impl Default for IcClrTxAbrt {
         IcClrTxAbrt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrTxAbrt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrTxAbrt")
@@ -510,6 +522,7 @@ impl Default for IcClrTxOver {
         IcClrTxOver(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcClrTxOver {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcClrTxOver")
@@ -635,6 +648,7 @@ impl Default for IcCompParam1 {
         IcCompParam1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcCompParam1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcCompParam1")
@@ -787,6 +801,7 @@ impl Default for IcCon {
         IcCon(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcCon {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcCon")
@@ -884,6 +899,7 @@ impl Default for IcDataCmd {
         IcDataCmd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcDataCmd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcDataCmd")
@@ -937,6 +953,7 @@ impl Default for IcDmaCr {
         IcDmaCr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcDmaCr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcDmaCr")
@@ -980,6 +997,7 @@ impl Default for IcDmaRdlr {
         IcDmaRdlr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcDmaRdlr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcDmaRdlr")
@@ -1017,6 +1035,7 @@ impl Default for IcDmaTdlr {
         IcDmaTdlr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcDmaTdlr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcDmaTdlr")
@@ -1078,6 +1097,7 @@ impl Default for IcEnable {
         IcEnable(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcEnable {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcEnable")
@@ -1147,6 +1167,7 @@ impl Default for IcEnableStatus {
         IcEnableStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcEnableStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcEnableStatus")
@@ -1186,6 +1207,7 @@ impl Default for IcFsSclHcnt {
         IcFsSclHcnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcFsSclHcnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcFsSclHcnt")
@@ -1227,6 +1249,7 @@ impl Default for IcFsSclLcnt {
         IcFsSclLcnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcFsSclLcnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcFsSclLcnt")
@@ -1268,6 +1291,7 @@ impl Default for IcFsSpklen {
         IcFsSpklen(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcFsSpklen {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcFsSpklen")
@@ -1453,6 +1477,7 @@ impl Default for IcIntrMask {
         IcIntrMask(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcIntrMask {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcIntrMask")
@@ -1646,6 +1671,7 @@ impl Default for IcIntrStat {
         IcIntrStat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcIntrStat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcIntrStat")
@@ -1839,6 +1865,7 @@ impl Default for IcRawIntrStat {
         IcRawIntrStat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcRawIntrStat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcRawIntrStat")
@@ -1888,6 +1915,7 @@ impl Default for IcRxTl {
         IcRxTl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcRxTl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcRxTl")
@@ -1925,6 +1953,7 @@ impl Default for IcRxflr {
         IcRxflr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcRxflr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcRxflr")
@@ -1962,6 +1991,7 @@ impl Default for IcSar {
         IcSar(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcSar {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcSar")
@@ -2011,6 +2041,7 @@ impl Default for IcSdaHold {
         IcSdaHold(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcSdaHold {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcSdaHold")
@@ -2054,6 +2085,7 @@ impl Default for IcSdaSetup {
         IcSdaSetup(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcSdaSetup {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcSdaSetup")
@@ -2091,6 +2123,7 @@ impl Default for IcSlvDataNackOnly {
         IcSlvDataNackOnly(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcSlvDataNackOnly {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcSlvDataNackOnly")
@@ -2128,6 +2161,7 @@ impl Default for IcSsSclHcnt {
         IcSsSclHcnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcSsSclHcnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcSsSclHcnt")
@@ -2169,6 +2203,7 @@ impl Default for IcSsSclLcnt {
         IcSsSclLcnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcSsSclLcnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcSsSclLcnt")
@@ -2282,6 +2317,7 @@ impl Default for IcStatus {
         IcStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcStatus")
@@ -2349,6 +2385,7 @@ impl Default for IcTar {
         IcTar(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcTar {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcTar")
@@ -2598,6 +2635,7 @@ impl Default for IcTxAbrtSource {
         IcTxAbrtSource(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcTxAbrtSource {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcTxAbrtSource")
@@ -2652,6 +2690,7 @@ impl Default for IcTxTl {
         IcTxTl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcTxTl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcTxTl")
@@ -2689,6 +2728,7 @@ impl Default for IcTxflr {
         IcTxflr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IcTxflr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IcTxflr")

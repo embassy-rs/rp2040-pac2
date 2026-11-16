@@ -20,6 +20,7 @@ impl Default for Armed {
         Armed(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Armed {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Armed")
@@ -69,6 +70,7 @@ impl Default for Dbgpause {
         Dbgpause(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dbgpause {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dbgpause")
@@ -114,6 +116,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")
@@ -152,6 +155,7 @@ impl Default for Locked {
         Locked(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Locked {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Locked")
@@ -187,6 +191,7 @@ impl Default for Pause {
         Pause(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pause {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pause")
@@ -222,6 +227,7 @@ impl Default for Source {
         Source(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Source {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Source")

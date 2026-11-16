@@ -180,6 +180,7 @@ impl Default for Done {
         Done(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Done {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Done")
@@ -391,6 +392,7 @@ impl Default for FrceOff {
         FrceOff(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FrceOff {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FrceOff")
@@ -602,6 +604,7 @@ impl Default for FrceOn {
         FrceOn(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FrceOn {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FrceOn")
@@ -813,6 +816,7 @@ impl Default for Wdsel {
         Wdsel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Wdsel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Wdsel")

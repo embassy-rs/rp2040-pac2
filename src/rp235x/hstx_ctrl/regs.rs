@@ -58,6 +58,7 @@ impl Default for Bit {
         Bit(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Bit {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Bit")
@@ -188,6 +189,7 @@ impl Default for Csr {
         Csr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Csr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Csr")
@@ -268,6 +270,7 @@ impl Default for ExpandShift {
         ExpandShift(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ExpandShift {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ExpandShift")
@@ -368,6 +371,7 @@ impl Default for ExpandTmds {
         ExpandTmds(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ExpandTmds {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ExpandTmds")

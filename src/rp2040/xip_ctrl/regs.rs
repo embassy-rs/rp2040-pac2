@@ -46,6 +46,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -91,6 +92,7 @@ impl Default for Flush {
         Flush(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Flush {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Flush")
@@ -152,6 +154,7 @@ impl Default for Stat {
         Stat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Stat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Stat")
@@ -197,6 +200,7 @@ impl Default for StreamAddr {
         StreamAddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for StreamAddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("StreamAddr")
@@ -238,6 +242,7 @@ impl Default for StreamCtr {
         StreamCtr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for StreamCtr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("StreamCtr")

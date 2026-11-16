@@ -20,6 +20,7 @@ impl Default for Count {
         Count(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Count {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Count")
@@ -69,6 +70,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -112,6 +114,7 @@ impl Default for Div {
         Div(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Div {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Div").field("div", &self.div()).finish()
@@ -148,6 +151,7 @@ impl Default for Dormant {
         Dormant(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dormant {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dormant")
@@ -257,6 +261,7 @@ impl Default for Freqa {
         Freqa(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Freqa {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Freqa")
@@ -348,6 +353,7 @@ impl Default for Freqb {
         Freqb(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Freqb {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Freqb")
@@ -433,6 +439,7 @@ impl Default for Phase {
         Phase(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Phase {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Phase")
@@ -478,6 +485,7 @@ impl Default for Randombit {
         Randombit(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Randombit {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Randombit")
@@ -551,6 +559,7 @@ impl Default for Status {
         Status(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Status {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Status")

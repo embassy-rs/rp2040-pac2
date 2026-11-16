@@ -20,6 +20,7 @@ impl Default for DoorbellInClr {
         DoorbellInClr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DoorbellInClr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DoorbellInClr")
@@ -59,6 +60,7 @@ impl Default for DoorbellInSet {
         DoorbellInSet(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DoorbellInSet {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DoorbellInSet")
@@ -98,6 +100,7 @@ impl Default for DoorbellOutClr {
         DoorbellOutClr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DoorbellOutClr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DoorbellOutClr")
@@ -137,6 +140,7 @@ impl Default for DoorbellOutSet {
         DoorbellOutSet(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DoorbellOutSet {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DoorbellOutSet")
@@ -214,6 +218,7 @@ impl Default for FifoSt {
         FifoSt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FifoSt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FifoSt")
@@ -259,6 +264,7 @@ impl Default for Interp0Accum0Add {
         Interp0Accum0Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0Accum0Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0Accum0Add")
@@ -298,6 +304,7 @@ impl Default for Interp0Accum1Add {
         Interp0Accum1Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0Accum1Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0Accum1Add")
@@ -471,6 +478,7 @@ impl Default for Interp0CtrlLane0 {
         Interp0CtrlLane0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0CtrlLane0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0CtrlLane0")
@@ -603,6 +611,7 @@ impl Default for Interp0CtrlLane1 {
         Interp0CtrlLane1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp0CtrlLane1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp0CtrlLane1")
@@ -645,6 +654,7 @@ impl Default for Interp1Accum0Add {
         Interp1Accum0Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1Accum0Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1Accum0Add")
@@ -684,6 +694,7 @@ impl Default for Interp1Accum1Add {
         Interp1Accum1Add(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1Accum1Add {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1Accum1Add")
@@ -857,6 +868,7 @@ impl Default for Interp1CtrlLane0 {
         Interp1CtrlLane0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1CtrlLane0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1CtrlLane0")
@@ -989,6 +1001,7 @@ impl Default for Interp1CtrlLane1 {
         Interp1CtrlLane1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Interp1CtrlLane1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Interp1CtrlLane1")
@@ -1069,6 +1082,7 @@ impl Default for MtimeCtrl {
         MtimeCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for MtimeCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("MtimeCtrl")
@@ -1133,6 +1147,7 @@ impl Default for PeriNonsec {
         PeriNonsec(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PeriNonsec {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PeriNonsec")
@@ -1214,6 +1229,7 @@ impl Default for RiscvSoftirq {
         RiscvSoftirq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RiscvSoftirq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RiscvSoftirq")
@@ -1362,6 +1378,7 @@ impl Default for TmdsCtrl {
         TmdsCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TmdsCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TmdsCtrl")

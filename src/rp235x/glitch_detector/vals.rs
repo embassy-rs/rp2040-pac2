@@ -15,6 +15,7 @@ impl Arm {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Arm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -63,6 +64,7 @@ impl Default {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Default {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -111,6 +113,7 @@ impl Disarm {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Disarm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

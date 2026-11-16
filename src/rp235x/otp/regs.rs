@@ -34,6 +34,7 @@ impl Default for Archsel {
         Archsel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Archsel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Archsel")
@@ -89,6 +90,7 @@ impl Default for ArchselStatus {
         ArchselStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ArchselStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ArchselStatus")
@@ -180,6 +182,7 @@ impl Default for Bist {
         Bist(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Bist {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Bist")
@@ -233,6 +236,7 @@ impl Default for Bootdis {
         Bootdis(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Bootdis {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Bootdis")
@@ -344,6 +348,7 @@ impl Default for Critical {
         Critical(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Critical {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Critical")
@@ -448,6 +453,7 @@ impl Default for Dbg {
         Dbg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dbg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dbg")
@@ -538,6 +544,7 @@ impl Default for Debugen {
         Debugen(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Debugen {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Debugen")
@@ -627,6 +634,7 @@ impl Default for DebugenLock {
         DebugenLock(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DebugenLock {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DebugenLock")
@@ -706,6 +714,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")
@@ -745,6 +754,7 @@ impl Default for KeyValid {
         KeyValid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for KeyValid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("KeyValid")
@@ -852,6 +862,7 @@ impl Default for SbpiInstr {
         SbpiInstr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SbpiInstr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SbpiInstr")
@@ -942,6 +953,7 @@ impl Default for SbpiStatus {
         SbpiStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SbpiStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SbpiStatus")
@@ -995,6 +1007,7 @@ impl Default for SwLock {
         SwLock(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SwLock {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SwLock")
@@ -1050,6 +1063,7 @@ impl Default for Usr {
         Usr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Usr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Usr")

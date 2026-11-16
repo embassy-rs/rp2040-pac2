@@ -154,6 +154,7 @@ impl Default for Uartcr {
         Uartcr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartcr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartcr")
@@ -226,6 +227,7 @@ impl Default for Uartdmacr {
         Uartdmacr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartdmacr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartdmacr")
@@ -319,6 +321,7 @@ impl Default for Uartdr {
         Uartdr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartdr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartdr")
@@ -360,6 +363,7 @@ impl Default for Uartfbrd {
         Uartfbrd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartfbrd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartfbrd")
@@ -497,6 +501,7 @@ impl Default for Uartfr {
         Uartfr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartfr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartfr")
@@ -542,6 +547,7 @@ impl Default for Uartibrd {
         Uartibrd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartibrd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartibrd")
@@ -703,6 +709,7 @@ impl Default for Uarticr {
         Uarticr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uarticr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uarticr")
@@ -762,6 +769,7 @@ impl Default for Uartifls {
         Uartifls(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartifls {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartifls")
@@ -805,6 +813,7 @@ impl Default for Uartilpr {
         Uartilpr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartilpr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartilpr")
@@ -962,6 +971,7 @@ impl Default for Uartimsc {
         Uartimsc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartimsc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartimsc")
@@ -1081,6 +1091,7 @@ impl Default for UartlcrH {
         UartlcrH(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UartlcrH {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UartlcrH")
@@ -1244,6 +1255,7 @@ impl Default for Uartmis {
         Uartmis(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartmis {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartmis")
@@ -1291,6 +1303,7 @@ impl Default for Uartpcellid0 {
         Uartpcellid0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartpcellid0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartpcellid0")
@@ -1332,6 +1345,7 @@ impl Default for Uartpcellid1 {
         Uartpcellid1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartpcellid1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartpcellid1")
@@ -1373,6 +1387,7 @@ impl Default for Uartpcellid2 {
         Uartpcellid2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartpcellid2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartpcellid2")
@@ -1414,6 +1429,7 @@ impl Default for Uartpcellid3 {
         Uartpcellid3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartpcellid3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartpcellid3")
@@ -1455,6 +1471,7 @@ impl Default for Uartperiphid0 {
         Uartperiphid0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartperiphid0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartperiphid0")
@@ -1508,6 +1525,7 @@ impl Default for Uartperiphid1 {
         Uartperiphid1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartperiphid1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartperiphid1")
@@ -1563,6 +1581,7 @@ impl Default for Uartperiphid2 {
         Uartperiphid2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartperiphid2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartperiphid2")
@@ -1606,6 +1625,7 @@ impl Default for Uartperiphid3 {
         Uartperiphid3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartperiphid3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartperiphid3")
@@ -1767,6 +1787,7 @@ impl Default for Uartris {
         Uartris(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartris {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartris")
@@ -1850,6 +1871,7 @@ impl Default for Uartrsr {
         Uartrsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uartrsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uartrsr")

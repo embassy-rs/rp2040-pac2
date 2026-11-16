@@ -20,6 +20,7 @@ impl Default for NmiMask1 {
         NmiMask1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for NmiMask1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("NmiMask1")
@@ -81,6 +82,7 @@ impl Default for Sleepctrl {
         Sleepctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sleepctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sleepctrl")

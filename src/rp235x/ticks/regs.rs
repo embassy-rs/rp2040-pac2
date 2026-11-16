@@ -21,6 +21,7 @@ impl Default for Proc0Count {
         Proc0Count(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Proc0Count {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Proc0Count")
@@ -74,6 +75,7 @@ impl Default for Proc0Ctrl {
         Proc0Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Proc0Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Proc0Ctrl")
@@ -116,6 +118,7 @@ impl Default for Proc0Cycles {
         Proc0Cycles(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Proc0Cycles {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Proc0Cycles")
@@ -156,6 +159,7 @@ impl Default for Proc1Count {
         Proc1Count(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Proc1Count {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Proc1Count")
@@ -209,6 +213,7 @@ impl Default for Proc1Ctrl {
         Proc1Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Proc1Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Proc1Ctrl")
@@ -251,6 +256,7 @@ impl Default for Proc1Cycles {
         Proc1Cycles(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Proc1Cycles {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Proc1Cycles")
@@ -291,6 +297,7 @@ impl Default for RiscvCount {
         RiscvCount(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RiscvCount {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RiscvCount")
@@ -344,6 +351,7 @@ impl Default for RiscvCtrl {
         RiscvCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RiscvCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RiscvCtrl")
@@ -386,6 +394,7 @@ impl Default for RiscvCycles {
         RiscvCycles(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RiscvCycles {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RiscvCycles")
@@ -426,6 +435,7 @@ impl Default for Timer0Count {
         Timer0Count(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer0Count {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer0Count")
@@ -479,6 +489,7 @@ impl Default for Timer0Ctrl {
         Timer0Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer0Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer0Ctrl")
@@ -521,6 +532,7 @@ impl Default for Timer0Cycles {
         Timer0Cycles(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer0Cycles {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer0Cycles")
@@ -561,6 +573,7 @@ impl Default for Timer1Count {
         Timer1Count(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer1Count {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer1Count")
@@ -614,6 +627,7 @@ impl Default for Timer1Ctrl {
         Timer1Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer1Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer1Ctrl")
@@ -656,6 +670,7 @@ impl Default for Timer1Cycles {
         Timer1Cycles(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timer1Cycles {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timer1Cycles")
@@ -696,6 +711,7 @@ impl Default for WatchdogCount {
         WatchdogCount(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for WatchdogCount {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("WatchdogCount")
@@ -749,6 +765,7 @@ impl Default for WatchdogCtrl {
         WatchdogCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for WatchdogCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("WatchdogCtrl")
@@ -791,6 +808,7 @@ impl Default for WatchdogCycles {
         WatchdogCycles(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for WatchdogCycles {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("WatchdogCycles")

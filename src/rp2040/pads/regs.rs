@@ -94,6 +94,7 @@ impl Default for GpioCtrl {
         GpioCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for GpioCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("GpioCtrl")
@@ -135,6 +136,7 @@ impl Default for VoltageSelect {
         VoltageSelect(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for VoltageSelect {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("VoltageSelect")

@@ -58,6 +58,7 @@ impl Default for Cs {
         Cs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cs")
@@ -105,6 +106,7 @@ impl Default for FbdivInt {
         FbdivInt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FbdivInt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FbdivInt")
@@ -140,6 +142,7 @@ impl Default for Inte {
         Inte(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Inte {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Inte")
@@ -179,6 +182,7 @@ impl Default for Intf {
         Intf(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Intf {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Intf")
@@ -218,6 +222,7 @@ impl Default for Intr {
         Intr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Intr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Intr")
@@ -257,6 +262,7 @@ impl Default for Ints {
         Ints(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ints {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ints")
@@ -310,6 +316,7 @@ impl Default for Prim {
         Prim(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Prim {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Prim")
@@ -389,6 +396,7 @@ impl Default for Pwr {
         Pwr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pwr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pwr")

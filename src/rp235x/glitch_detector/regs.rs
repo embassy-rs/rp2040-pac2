@@ -20,6 +20,7 @@ impl Default for Arm {
         Arm(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Arm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Arm").field("arm", &self.arm()).finish()
@@ -54,6 +55,7 @@ impl Default for Disarm {
         Disarm(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Disarm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Disarm")
@@ -90,6 +92,7 @@ impl Default for Lock {
         Lock(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lock {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lock").field("lock", &self.lock()).finish()
@@ -219,6 +222,7 @@ impl Default for Sensitivity {
         Sensitivity(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sensitivity {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sensitivity")
@@ -262,6 +266,7 @@ impl Default for TrigForce {
         TrigForce(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrigForce {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrigForce")
@@ -327,6 +332,7 @@ impl Default for TrigStatus {
         TrigStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TrigStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TrigStatus")

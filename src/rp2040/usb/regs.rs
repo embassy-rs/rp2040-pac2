@@ -34,6 +34,7 @@ impl Default for AddrEndp {
         AddrEndp(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AddrEndp {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AddrEndp")
@@ -113,6 +114,7 @@ impl Default for AddrEndpX {
         AddrEndpX(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for AddrEndpX {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("AddrEndpX")
@@ -169,6 +171,7 @@ impl Default for BuffCpuShouldHandle {
         BuffCpuShouldHandle(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BuffCpuShouldHandle {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BuffCpuShouldHandle")
@@ -253,6 +256,7 @@ impl Default for BuffStatus {
         BuffStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BuffStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BuffStatus")
@@ -337,6 +341,7 @@ impl Default for EpAbort {
         EpAbort(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for EpAbort {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("EpAbort")
@@ -421,6 +426,7 @@ impl Default for EpAbortDone {
         EpAbortDone(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for EpAbortDone {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("EpAbortDone")
@@ -497,6 +503,7 @@ impl Default for EpStallArm {
         EpStallArm(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for EpStallArm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("EpStallArm")
@@ -556,6 +563,7 @@ impl Default for EpStatusStallNak {
         EpStatusStallNak(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for EpStatusStallNak {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("EpStatusStallNak")
@@ -852,6 +860,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")
@@ -908,6 +917,7 @@ impl Default for IntEpCtrl {
         IntEpCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IntEpCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IntEpCtrl")
@@ -973,6 +983,7 @@ impl Default for MainCtrl {
         MainCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for MainCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("MainCtrl")
@@ -1024,6 +1035,7 @@ impl Default for NakPoll {
         NakPoll(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for NakPoll {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("NakPoll")
@@ -1343,6 +1355,7 @@ impl Default for SieCtrl {
         SieCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SieCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SieCtrl")
@@ -1607,6 +1620,7 @@ impl Default for SieStatus {
         SieStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SieStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SieStatus")
@@ -1659,6 +1673,7 @@ impl Default for SofRd {
         SofRd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SofRd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SofRd")
@@ -1694,6 +1709,7 @@ impl Default for SofWr {
         SofWr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SofWr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SofWr")
@@ -1759,6 +1775,7 @@ impl Default for UsbMuxing {
         UsbMuxing(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbMuxing {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbMuxing")
@@ -1847,6 +1864,7 @@ impl Default for UsbPwr {
         UsbPwr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbPwr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbPwr")
@@ -2121,6 +2139,7 @@ impl Default for UsbphyDirect {
         UsbphyDirect(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbphyDirect {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbphyDirect")
@@ -2319,6 +2338,7 @@ impl Default for UsbphyDirectOverride {
         UsbphyDirectOverride(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbphyDirectOverride {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbphyDirectOverride")
@@ -2387,6 +2407,7 @@ impl Default for UsbphyTrim {
         UsbphyTrim(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbphyTrim {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbphyTrim")

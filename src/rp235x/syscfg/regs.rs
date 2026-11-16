@@ -22,6 +22,7 @@ impl Default for Auxctrl {
         Auxctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Auxctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Auxctrl")
@@ -95,6 +96,7 @@ impl Default for Dbgforce {
         Dbgforce(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dbgforce {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dbgforce")
@@ -260,6 +262,7 @@ impl Default for Mempowerdown {
         Mempowerdown(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mempowerdown {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mempowerdown")
@@ -321,6 +324,7 @@ impl Default for ProcConfig {
         ProcConfig(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ProcConfig {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ProcConfig")
@@ -412,6 +416,7 @@ impl Default for ProcInSyncBypassHi {
         ProcInSyncBypassHi(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ProcInSyncBypassHi {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ProcInSyncBypassHi")

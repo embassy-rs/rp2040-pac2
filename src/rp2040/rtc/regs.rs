@@ -20,6 +20,7 @@ impl Default for ClkdivM1 {
         ClkdivM1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ClkdivM1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ClkdivM1")
@@ -93,6 +94,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -131,6 +133,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int").field("rtc", &self.rtc()).finish()
@@ -248,6 +251,7 @@ impl Default for IrqSetup0 {
         IrqSetup0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IrqSetup0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IrqSetup0")
@@ -376,6 +380,7 @@ impl Default for IrqSetup1 {
         IrqSetup1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IrqSetup1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IrqSetup1")
@@ -456,6 +461,7 @@ impl Default for Rtc0 {
         Rtc0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rtc0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rtc0")
@@ -527,6 +533,7 @@ impl Default for Rtc1 {
         Rtc1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rtc1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rtc1")
@@ -596,6 +603,7 @@ impl Default for Setup0 {
         Setup0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Setup0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Setup0")
@@ -677,6 +685,7 @@ impl Default for Setup1 {
         Setup1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Setup1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Setup1")

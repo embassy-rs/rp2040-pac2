@@ -118,6 +118,7 @@ impl Default for Cs {
         Cs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cs")
@@ -175,6 +176,7 @@ impl Default for Div {
         Div(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Div {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Div")
@@ -322,6 +324,7 @@ impl Default for Fcs {
         Fcs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fcs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fcs")
@@ -378,6 +381,7 @@ impl Default for Fifo {
         Fifo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fifo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fifo")
@@ -421,6 +425,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int").field("fifo", &self.fifo()).finish()
@@ -454,6 +459,7 @@ impl Default for Result {
         Result(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Result {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Result")

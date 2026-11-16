@@ -106,6 +106,7 @@ impl Default for Access {
         Access(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Access {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Access")
@@ -148,6 +149,7 @@ impl Default for Cfgreset {
         Cfgreset(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cfgreset {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cfgreset")
@@ -183,6 +185,7 @@ impl Default for ForceCoreNs {
         ForceCoreNs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ForceCoreNs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ForceCoreNs")
@@ -268,6 +271,7 @@ impl Default for GpioNsmask1 {
         GpioNsmask1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for GpioNsmask1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("GpioNsmask1")
@@ -338,6 +342,7 @@ impl Default for Lock {
         Lock(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lock {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lock")

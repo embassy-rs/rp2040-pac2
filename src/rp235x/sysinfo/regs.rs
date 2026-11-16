@@ -50,6 +50,7 @@ impl Default for ChipId {
         ChipId(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChipId {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChipId")
@@ -87,6 +88,7 @@ impl Default for PackageSel {
         PackageSel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PackageSel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PackageSel")
@@ -166,6 +168,7 @@ impl Default for Platform {
         Platform(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Platform {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Platform")

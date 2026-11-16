@@ -17,6 +17,7 @@ rt = ["cortex-m-rt/device"]
 rp2040 = []
 rp235x = []
 defmt = ["dep:defmt"]
+debug = []
 
 [package.metadata.embassy_docs]
 src_base = "https://github.com/embassy-rs/rp-pac/blob/v$VERSION/src/"

@@ -260,6 +260,7 @@ impl Default for Peripherals {
         Peripherals(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Peripherals {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Peripherals")
@@ -559,6 +560,7 @@ impl Default for Wdsel {
         Wdsel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Wdsel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Wdsel")

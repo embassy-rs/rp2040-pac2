@@ -22,6 +22,7 @@ impl Default for QmiDirectRx {
         QmiDirectRx(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for QmiDirectRx {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("QmiDirectRx")
@@ -111,6 +112,7 @@ impl Default for QmiDirectTx {
         QmiDirectTx(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for QmiDirectTx {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("QmiDirectTx")

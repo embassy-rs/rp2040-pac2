@@ -12,6 +12,7 @@ impl Div {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Div {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -56,6 +57,7 @@ impl Dormant {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dormant {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -102,6 +104,7 @@ impl Enable {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Enable {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -150,6 +153,7 @@ impl FreqRange {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FreqRange {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -199,6 +203,7 @@ impl Passwd {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Passwd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

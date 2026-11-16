@@ -106,6 +106,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -186,6 +187,7 @@ impl Default for DbgCfginfo {
         DbgCfginfo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DbgCfginfo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DbgCfginfo")
@@ -262,6 +264,7 @@ impl Default for Fdebug {
         Fdebug(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fdebug {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fdebug")
@@ -377,6 +380,7 @@ impl Default for Flevel {
         Flevel(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Flevel {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Flevel")
@@ -457,6 +461,7 @@ impl Default for Fstat {
         Fstat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fstat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fstat")
@@ -502,6 +507,7 @@ impl Default for Gpiobase {
         Gpiobase(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpiobase {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpiobase")
@@ -537,6 +543,7 @@ impl Default for InstrMem {
         InstrMem(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for InstrMem {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("InstrMem")
@@ -722,6 +729,7 @@ impl Default for Intr {
         Intr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Intr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Intr")
@@ -772,6 +780,7 @@ impl Default for Irq {
         Irq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Irq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Irq").field("irq", &self.irq()).finish()
@@ -805,6 +814,7 @@ impl Default for IrqForce {
         IrqForce(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for IrqForce {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("IrqForce")
@@ -840,6 +850,7 @@ impl Default for SmAddr {
         SmAddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SmAddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SmAddr")
@@ -889,6 +900,7 @@ impl Default for SmClkdiv {
         SmClkdiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SmClkdiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SmClkdiv")
@@ -1052,6 +1064,7 @@ impl Default for SmExecctrl {
         SmExecctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SmExecctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SmExecctrl")
@@ -1097,6 +1110,7 @@ impl Default for SmInstr {
         SmInstr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SmInstr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SmInstr")
@@ -1206,6 +1220,7 @@ impl Default for SmPinctrl {
         SmPinctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SmPinctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SmPinctrl")
@@ -1369,6 +1384,7 @@ impl Default for SmShiftctrl {
         SmShiftctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for SmShiftctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("SmShiftctrl")

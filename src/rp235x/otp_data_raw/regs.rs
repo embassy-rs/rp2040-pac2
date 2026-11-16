@@ -258,6 +258,7 @@ impl Default for BootFlags0 {
         BootFlags0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootFlags0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootFlags0")
@@ -370,6 +371,7 @@ impl Default for BootFlags1 {
         BootFlags1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootFlags1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootFlags1")
@@ -422,6 +424,7 @@ impl Default for BootselLedCfg {
         BootselLedCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootselLedCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootselLedCfg")
@@ -501,6 +504,7 @@ impl Default for BootselPllCfg {
         BootselPllCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootselPllCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootselPllCfg")
@@ -553,6 +557,7 @@ impl Default for BootselXoscCfg {
         BootselXoscCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for BootselXoscCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("BootselXoscCfg")
@@ -608,6 +613,7 @@ impl Default for Crit0 {
         Crit0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crit0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crit0")
@@ -711,6 +717,7 @@ impl Default for Crit1 {
         Crit1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crit1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crit1")
@@ -789,6 +796,7 @@ impl Default for FlashDevinfo {
         FlashDevinfo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for FlashDevinfo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("FlashDevinfo")
@@ -851,6 +859,7 @@ impl Default for KeyValid {
         KeyValid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for KeyValid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("KeyValid")
@@ -956,6 +965,7 @@ impl Default for PageLock0 {
         PageLock0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PageLock0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PageLock0")
@@ -1046,6 +1056,7 @@ impl Default for PageLock1 {
         PageLock1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PageLock1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PageLock1")
@@ -1299,6 +1310,7 @@ impl Default for UsbBootFlags {
         UsbBootFlags(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbBootFlags {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbBootFlags")
@@ -1400,6 +1412,7 @@ impl Default for UsbWhiteLabelAddr {
         UsbWhiteLabelAddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for UsbWhiteLabelAddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("UsbWhiteLabelAddr")

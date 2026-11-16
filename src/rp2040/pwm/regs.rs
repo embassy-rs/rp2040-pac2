@@ -30,6 +30,7 @@ impl Default for ChCc {
         ChCc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChCc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChCc")
@@ -138,6 +139,7 @@ impl Default for ChCsr {
         ChCsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChCsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChCsr")
@@ -179,6 +181,7 @@ impl Default for ChCtr {
         ChCtr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChCtr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChCtr").field("ctr", &self.ctr()).finish()
@@ -222,6 +225,7 @@ impl Default for ChDiv {
         ChDiv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChDiv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChDiv")
@@ -263,6 +267,7 @@ impl Default for ChTop {
         ChTop(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChTop {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChTop").field("top", &self.top()).finish()
@@ -366,6 +371,7 @@ impl Default for En {
         En(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for En {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("En")
@@ -478,6 +484,7 @@ impl Default for Inte {
         Inte(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Inte {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Inte")
@@ -590,6 +597,7 @@ impl Default for Intf {
         Intf(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Intf {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Intf")
@@ -702,6 +710,7 @@ impl Default for Intr {
         Intr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Intr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Intr")
@@ -814,6 +823,7 @@ impl Default for Ints {
         Ints(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ints {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ints")

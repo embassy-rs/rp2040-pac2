@@ -34,6 +34,7 @@ impl Default for Atrans {
         Atrans(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Atrans {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Atrans")
@@ -233,6 +234,7 @@ impl Default for DirectCsr {
         DirectCsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DirectCsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DirectCsr")
@@ -283,6 +285,7 @@ impl Default for DirectRx {
         DirectRx(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DirectRx {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DirectRx")
@@ -368,6 +371,7 @@ impl Default for DirectTx {
         DirectTx(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for DirectTx {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("DirectTx")
@@ -421,6 +425,7 @@ impl Default for Rcmd {
         Rcmd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rcmd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rcmd")
@@ -560,6 +565,7 @@ impl Default for Rfmt {
         Rfmt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rfmt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rfmt")
@@ -689,6 +695,7 @@ impl Default for Timing {
         Timing(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Timing {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Timing")
@@ -745,6 +752,7 @@ impl Default for Wcmd {
         Wcmd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Wcmd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Wcmd")
@@ -884,6 +892,7 @@ impl Default for Wfmt {
         Wfmt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Wfmt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Wfmt")
